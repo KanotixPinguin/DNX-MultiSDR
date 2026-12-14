@@ -34,13 +34,13 @@ schnellsten ans Ziel — der Unterschied hat mir selbst schon eine Sendelücke v
 
 Weil diese Module **an einen Empfänger gebunden** sind: Sie erzeugen keine eigenständigen
 Kartendienste, sondern dekodieren Signale eines RX. Ohne aktiven RX fragt der Dialog nach
-einer Quelle (RTL-SDR, Airspy, DSP Test Source oder Remote). Mit einem RX öffnen sich die
+einer Quelle (RTL-SDR, DSP Test Source oder Remote; Airspy ist in Vorbereitung). Mit einem RX öffnen sich die
 Modul-Fenster daneben (siehe Screenshots in [add-channel.md](add-channel.md#rx--wetterdecoder)).
 
 ## Läuft das auch ohne RTL-SDR?
 
 Die Oberfläche läuft komplett, die meisten Datenbanken/Karten/Wettermodule auch —
-für Live-Funk braucht es eine Quelle: RTL-SDR (empfohlen), Airspy, oder `DSP Test Source`
+für Live-Funk braucht es eine Quelle: RTL-SDR (empfohlen) oder `DSP Test Source`
 zum reinen Kennenlernen (synthetisches Signal).
 
 ## Benötigt die App Internet?

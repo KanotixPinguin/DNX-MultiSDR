@@ -36,7 +36,7 @@
 ## Was ist DNX MultiSDR?
 
 DNX MultiSDR ist eine umfangreiche Funk- und Datenplattform rund um Software Defined
-Radio (RTL-SDR, Airspy u. a.), die ich aus reinem Interesse und für das gemeinsame
+Radio (heute RTL-SDR; Airspy in Vorbereitung, weitere Geräte geplant), die ich aus reinem Interesse und für das gemeinsame
 Hobby Funk entwickelt habe. Sie verbindet eine moderne, dunkle Browser-Bedienoberfläche
 mit leistungsfähigen Empfangs-, Dekodier-, Kartierungs- und Wettermodulen:
 
@@ -47,6 +47,28 @@ mit leistungsfähigen Empfangs-, Dekodier-, Kartierungs- und Wettermodulen:
 - **Karten**: Welt-Frequenzdatenbank (≈ 29.000 Einträge), Band-Browser, 2D/3D-Karten (OpenStreetMap/Leaflet, Cesium)
 - **Sprache & Assistent**: Lokale Befehlsleiste mit Sprachsteuerung ("Los" / "Sprechen" / "Bereit"), lokaler KI-Stack (Ollama) — optional
 - **Arbeitsbereiche & Fenster-Management**: Raster-Anordnung, Kaskade/Kacheln, 4 Arbeitsbereiche, Layout-Import/Export (JSON)
+
+## Funktionsstatus (Kurz)
+
+Vollständige Liste mit Status (umgesetzt / teilweise / in Vorbereitung / geplant):
+[docs/funktionsstatus.md](docs/funktionsstatus.md).
+
+- **Empfangsgerät:** heute RTL-SDR. Airspy ist in Vorbereitung und noch nicht nutzbar.
+  HackRF, SDRplay, BladeRF, LimeSDR, PlutoSDR und USRP sind geplant.
+- **Bänder und Suche:** Kurzwahl-Knöpfe für die Amateurfunkbänder, Band-Browser und Frequenz-Scanner.
+  Eine automatische Klassifizierung der Frequenzen per Machine Learning ist geplant.
+- **Digital:** DMR, TETRA, D-STAR, M17, NXDN, YSF, FT8, Pager und DAB+ sind umgesetzt. P25 nur teilweise (Audio über externe Komponente).
+- **Flug und Schiff:** ADS-B mit Flugzeugliste und Karte, ACARS, AIS mit Schiffsliste. VDL2, HFDL und UAT 978 sind teilweise umgesetzt.
+- **Wetter:** DWD-Warnungen, Radar, Blitzdaten, 2D- und 3D-Karten, HF-Fax. Wettersatelliten-Bilder (APT/LRPT) sind geplant.
+- **Nicht umgesetzt:** DVB-T/T2/C/S2 und FM-RDS.
+
+## Weitere Screenshots: Dekoder
+
+| | |
+|---|---|
+| ![ACARS-Fenster mit Sync-, Lock- und CRC-Anzeige](docs/screens/93-acars-fenster.png) | ![VDL2-Fenster](docs/screens/94-vdl2-fenster.png) |
+| ![UAT 978](docs/screens/95-uat978-fenster.png) | ![HFDL](docs/screens/96-hfdl-fenster.png) |
+| ![Radiosonde-Demodulator](docs/screens/97-radiosonde-menue.png) | ![Pager](docs/screens/99-pager-fenster.png) |
 
 ## Was ist das NICHT?
 
@@ -67,12 +89,13 @@ mit leistungsfähigen Empfangs-, Dekodier-, Kartierungs- und Wettermodulen:
 | [docs/bedienung.md](docs/bedienung.md) | **Bedienelemente im Detail**: Fenster-Titelleiste + ≡-Menü, Raster 2–6, Anordnung AN/AUS, Befehlsleiste + `Los`, Decoder-START (wie/wann/wo), Device Einstellungen, EQ, Statuszeile |
 | [docs/installation.md](docs/installation.md) | Betrieb mit Docker und ohne Docker, Zusatz-Container und warum |
 | [docs/architektur.md](docs/architektur.md) | Warum nicht alles in JavaScript gebaut ist |
+| [docs/funktionsstatus.md](docs/funktionsstatus.md) | **Was ist umgesetzt, was nur teilweise, was ist geplant** (Geräte, Modi, Wetter, Sweep, ML …) |
 | [docs/faq.md](docs/faq.md) | Häufige Fragen (eigene API-Schlüssel, Datenquellen, Offline-Betrieb …) |
 | [docs/disclaimer.md](docs/disclaimer.md) | Der vollständige Disclaimer |
 
 ## Schnellstart (in eigenen Worten)
 
-1. **Empfänger anbinden** — `+ Add RX`, Gerät wählen (RTL-SDR, Airspy, DSP Test Source, Remote IP:Port), hinzufügen.
+1. **Empfänger anbinden** — `+ Add RX`, Gerät wählen (RTL-SDR, DSP Test Source, Remote IP:Port), hinzufügen.
 2. **Fenster anordnen** — die App ordnet Fenster automatisch im Raster an (Toolbar: `Anordnung: AN`, `Raster: 4`).
 3. **Kanal hinzufügen** — `+ Add Channel` öffnet die Kanalpalette (Satelliten / Sky / Wetter).
 4. **Werkzeuge** — Menü `Tools` für Scanner, Manager, Decoder und Band-Browser.

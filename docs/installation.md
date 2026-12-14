@@ -68,7 +68,8 @@ ist das derzeit eh eine Fingerübung für Gleichgesinnte.
 - **RTL-SDR Blog V3** (RTL2838) — die von mir genutzte Antenne deckt **nur
   100 kHz – 30 MHz** ab, d. h. HF ist das Haupteinsatzgebiet; für VHF/UHF gilt
   das entsprechend nicht. Es gibt nur einen Stick (kein Dual-DSP).
-- Optional: **Airspy R2** stattdessen.
+- **Airspy R2**: Treiber in Vorbereitung. Ein Test-Build existiert, der Betrieb ist noch
+  nicht freigegeben (siehe [funktionsstatus.md](funktionsstatus.md)).
 - Eine **HF-Antenne** ist das A und O (Dummy-Loads lügen nicht, Langdrähte schon).
 - Optional: HF-Konverter (z. B. 125–225 MHz ZF) für „echtes“ HF mit RTL.
 

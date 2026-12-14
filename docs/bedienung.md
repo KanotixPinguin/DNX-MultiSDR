@@ -177,7 +177,7 @@ als obsolet markiert und hier nur zur Vollständigkeit dokumentiert.
 
 - **Scan** — angeschlossene SDR-Geräte neu suchen
 - **Liste** — `DSP Test Source` (synthetisch, hardwarefrei), `RTL-SDR Blog V3 (USB)`,
-  `Airspy R2` (*neu*), `Remote: IP:Port`; unter jedem Eintrag steht `RX <n> · Fenster
+  `Remote: IP:Port`; `Airspy R2` steht in der Liste, ist aber noch nicht nutzbar (in Vorbereitung); unter jedem Eintrag steht `RX <n> · Fenster
   offen/geschlossen` bzw. „RX-Nummer wird beim Hinzufügen vergeben · bereit“
 - Rechts oben die **nächste freie Nummer** (`3 · rx-003`) wie im Kopf des RX-Fensters
 - `Hinzufügen` übernimmt die Auswahl und öffnet das RX-Fenster; `Abbrechen` schließt

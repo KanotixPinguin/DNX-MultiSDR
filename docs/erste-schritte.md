@@ -23,7 +23,7 @@ Unten links `NEU LADEN` lädt die Anwendung komplett neu (harter Reload).
 | Element | Funktion |
 |---|---|
 | **Device** (grün, links) | Zeigt den verbundenen Empfänger / Status des Geräte-Stacks |
-| **+ Add RX** | Empfänger hinzufügen (RTL-SDR, Airspy, DSP Test Source, Remote IP:Port) |
+| **+ Add RX** | Empfänger hinzufügen (RTL-SDR, DSP Test Source, Remote IP:Port; Airspy in Vorbereitung) |
 | **+ Add Channel** | Kanalpalette öffnen (Satelliten / Sky / Wetter) — siehe [add-channel.md](add-channel.md) |
 | ⚙ (Zahnrad) | Geräte-Optionen |
 | **Viewport FIT** | Ansicht auf Fenster-Inhalt einpassen |
@@ -65,7 +65,7 @@ Der Dialog `Receiver hinzufügen` listet die verfügbaren Empfänger:
 | Eintrag | Beschreibung |
 |---|---|
 | **RTL-SDR Blog V3 (USB)** | Der angeschlossene RTL-SDR V3 (Chip‑ID RTL2838). Zeigt `RX 4 · Fenster geschlossen`, solange das Fenster zu ist. |
-| **Airspy R2** | Airspy R2 (falls angeschlossen) |
+| **Airspy R2** | In der Liste, noch nicht nutzbar (Treiber in Vorbereitung) |
 | **DSP Test Source** | Synthetische Testquelle ohne Hardware — ideal zum Ausprobieren der Oberfläche |
 | **Remote: IP:Port** | Ein im Netzwerk verfügbarer DNX-DSP/RTL-Worker |
 

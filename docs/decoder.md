@@ -41,8 +41,8 @@ Dekoder-Anweisung, passiert einfach nichts. **Empfang/Dekodierung starten tut nu
   `+` richtet es auf 1 090 / 433,9 MHz o. ä. ein
 - **DSP Test Source** — simuliertes HF-Rauschen/Signal ohne Hardware; ideal zum
   Anordnen, Ausprobieren und für diese Doku
-- **Airspy R2** — Eintrag vorhanden, in dieser Beta als *neu* markiert (Nummer
-  wird beim Hinzufügen vergeben, Status *bereit*)
+- **Airspy R2** — steht in der Liste, ist aber **noch nicht nutzbar**. Der Treiber
+  ist in Vorbereitung (Stand und Grenzen: [funktionsstatus.md](funktionsstatus.md))
 - **Remote: IP:Port** — direktes Einbinden eines entfernten DNX-DSPs über Netz
 
 `🔍 Scan` sucht angeschlossene Geräte erneut. **`Hinzufügen`** übernimmt die Auswahl
