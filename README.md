@@ -14,6 +14,25 @@
 
 ![Hauptfenster](docs/screens/01-hauptfenster.png)
 
+## Galerie
+
+**Hauptseite mit Empfänger**
+![Hauptseite mit Empfänger](docs/screens/90-hauptseite-mit-rx.png)
+
+**Demodulator-Menü (+ im Empfänger-Fenster)**
+![Demodulator-Menü](docs/screens/91-demodulator-menue.png)
+
+**ADD RX – Empfänger hinzufügen**
+![ADD RX](docs/screens/92-add-rx-dialog-neu.png)
+
+| | |
+|---|---|
+| ![Add Channel](docs/screens/03-add-channel.png) | ![Satelliten](docs/screens/07-sat-satelliten-fenster.png) |
+| ![Wetter 2D](docs/screens/18-wetter-karte-2d.png) | ![Multidecoder](docs/screens/33-tools-multidecoder.png) |
+| ![ADS-B](docs/screens/45-adsb-fenster.png) | ![D-Star](docs/screens/46-dstar-fenster.png) |
+| ![SSTV](docs/screens/50-sstv-wasserfall.png) | ![P25](docs/screens/53-p25-fenster.png) |
+| ![FFT](docs/screens/58-fft-einstellungen.png) | ![Anordnung AUS](docs/screens/67-anordnung-aus.png) |
+
 ## Was ist DNX MultiSDR?
 
 DNX MultiSDR ist eine umfangreiche Funk- und Datenplattform rund um Software Defined
